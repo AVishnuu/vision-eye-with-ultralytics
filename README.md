@@ -1,0 +1,1 @@
+VisionEye is an interactive traffic monitoring and object detection system built with Ultralytics YOLOv10. This system enables real-time object detection, classification, and zone-based traffic analysis with customizable monitoring areas.
